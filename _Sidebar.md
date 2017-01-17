@@ -2,12 +2,12 @@
 - [Om prosjektet](Om)
 
 ###  Krav
-- [User stories](User_stories)
+- [User stories](User-stories)
 - [Domenemodell](Domenemodell)
 
 ### MMI
 - [Brukertester](Brukertester)
-- [Konseptuelle modeller](Konseptuelle_modeller)
+- [Konseptuelle modeller](Konseptuelle-modeller)
 
 ### Systemdokumentasjon
 - [Arkitektur](Arkitektur)
@@ -17,5 +17,5 @@
 - [Databasemodell](Databasemodell)
 - [Dokumentasjon av kildekode](Kodedokumentasjon)
 - [Installasjon](Installasjon)
-- [CI og testing](CI_og_testing)
+- [CI og testing](CI-og-testing)
 - [Sikkerhet](Sikkerhet)
