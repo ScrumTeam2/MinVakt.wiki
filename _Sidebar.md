@@ -1,21 +1,21 @@
 ### Prosjektinformasjon
-- Om prosjektet
+- [Om prosjektet](Om)
 
 ###  Krav
-- User stories
-- Domenemodell
+- [User stories](User_stories)
+- [Domenemodell](Domenemodell)
 
 ### MMI
-- Brukertester
-- Konseptuelle modeller
+- [Brukertester](Brukertester)
+- [Konseptuelle modeller](Konseptuelle_modeller)
 
 ### Systemdokumentasjon
 - [Arkitektur](Arkitektur)
 - [Prosjektstruktur](Prosjektstruktur)
-- Klassediagram
-- Servertjenester
-- Databasemodell
-- Kildekode
-- Installasjon
-- CI og testing
-- Sikkerhet
+- [Klassediagram](Klassediagram)
+- [Servertjenester](Servertjenester)
+- [Databasemodell](Databasemodell)
+- [Dokumentasjon av kildekode](Kodedokumentasjon)
+- [Installasjon](Installasjon)
+- [CI og testing](CI_og_testing)
+- [Sikkerhet](Sikkerhet)
