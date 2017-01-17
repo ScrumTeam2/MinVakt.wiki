@@ -10,8 +10,8 @@
 - Konseptuelle modeller
 
 ### Systemdokumentasjon
-- [Arkitektur](https://github.com/ScrumTeam2/MinVakt/wiki/Arkitektur)
-- Prosjektstruktur
+- [Arkitektur](Arkitektur)
+- [Prosjektstruktur](Prosjektstruktur)
 - Klassediagram
 - Servertjenester
 - Databasemodell
