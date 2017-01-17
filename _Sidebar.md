@@ -1,9 +1,16 @@
+### Prosjektinformasjon
+- Om prosjektet
+
 ###  Krav
 - User stories
 - Domenemodell
 
+### MMI
+- Brukertester
+- Konseptuelle modeller
+
 ### Systemdokumentasjon
-- Arkitektur
+- [Arkitektur](https://github.com/ScrumTeam2/MinVakt/wiki/Arkitektur)
 - Prosjektstruktur
 - Klassediagram
 - Servertjenester
