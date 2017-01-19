@@ -63,6 +63,14 @@ Comment: ?
 ###Timebank
 
 ###Endre passord
+- Sende mail med passord etter opprettelse av ny bruker (Back-end)
+- (DB-backend endre passord) _Lag test_
+- REST endre passord
+- REST glemt passord
+- JS glemt passord-form (AJAX)
+- HTML endre passord
+- JS endre passord (AJAX)
+
 ###Diverse
 Comment: Småting som må sjekkes ut som ikke har sammenheng med et spesifikt punkt.
 
