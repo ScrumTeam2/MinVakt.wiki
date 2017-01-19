@@ -27,11 +27,34 @@ Comment : Sender inn forespørsel, sjekker om det er tilgjengelige mennesker. Om
 ###Generere vaktliste
 Comment: Velger antall folk som skal være på jobb, en gang for hver dag i uken. Dette sendes til backend, som fyller opp vaktlisten (tar hensyn til stillingsprosent, ikke bli satt opp på samme dag (om det går opp), og at det er riktige ratioer mellom kategorier) i seks uker fremover. Dette blir sent til front-end.
 
-- Algoritme turnus (se kravene over)(Backend)
+- Legg til godkjent boolean i DB_shift (For å se om den genererte vaktlisten er godkjent(Database)
+- Algoritme turnus (se kravene over)(Back-end)
+- Rest sende turnus (Back-end)
+- Rest få turuns (Back-end)
+- Sjekk allerede registrert (Back-end)
+- Se over spørringer (Sjekke for boolean som er laget)
 - Registrere turnus (HTML)(Front-end)
 - Registrere turnus (JS)(Front-end)
-- 
+- Sende til edit shift (Dersom et skift som ikke er godkjent skal endres, sendes et rest-kall/sendes til edit_shift)(Front-end)
+- Popup allerede registrert(Front-end)
 
+
+###Administrere vakter
+Comment: ?
+
+- Endre staff_number i shift (Back-end)
+- Rest endre staff_number i shift (Back-end)
+- Endre staff_number i shift (Layout/Front-end)
+- Legg til/fjern ansatt fra shift (Siden som er laget for å se på genererte skift kan brukes)(Front-end)
+
+###
+
+
+
+
+###Timebank
+
+###Endre passord
 ###Diverse
 Comment: Småting som må sjekkes ut som ikke har sammenheng med et spesifikt punkt.
 
