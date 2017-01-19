@@ -17,12 +17,18 @@ Comment : Sender inn forespørsel, sjekker om det er tilgjengelige mennesker. Om
 - DBM hente byttevarsel (Sende melding til de som matchet vakten)(Backend)
 - Rest admin godkjenne vaktbytte (Back-end)
 - Rest admin godkjenne vaktbytte ()(Front-end)
-- Ansatt godkjenne vakt (Feed)(HTML)(Lage ny html side av admin feed, med kun meldinger)(Front-end)
+- Ansatt godkjenne vakt (Feed)(HTML)(Lage ny html side av admin feed, med kun meldinger)(Front-end) (knyttet til varsler lengere ned)
 - Ansatt godkjenne vakt (JS)(Hente inn data fra REST med javascript)(Front-end)
 - Admin godkjenne vakt (JS)(Legger inn funksjoner for å godkjenne byttet)
 - Bytte vakt (Kode innenfor egne skift)(Front-end)
 - Layout (Tegne opp hvordan man skal bytte) (Layout)
+- Automatisk velge ny ansvarsvakt ved godkjenning av vaktbytte (Back-end)
+- Vise advarsel om automatisk bytte av ansvarsvakt (admin front-end)
 
+- Varsel-tabell (db) (se meldinger over)
+- DB-backend for å lage varsel + slette varsel + hente varsler
+- REST-backend for å lage varsel + slette varsel + hente varsler
+- Gi ny ansvarsvakt varsel (backend etter godkjent vaktbytte)
 
 ###Generere vaktliste
 Comment: Velger antall folk som skal være på jobb, en gang for hver dag i uken. Dette sendes til backend, som fyller opp vaktlisten (tar hensyn til stillingsprosent, ikke bli satt opp på samme dag (om det går opp), og at det er riktige ratioer mellom kategorier) i seks uker fremover. Dette blir sent til front-end.
@@ -42,10 +48,12 @@ Comment: Velger antall folk som skal være på jobb, en gang for hver dag i uken
 ###Administrere vakter
 Comment: ?
 
-- Endre staff_number i shift (Back-end)
+- DB Endre staff_number i shift (Back-end)
 - Rest endre staff_number i shift (Back-end)
 - Endre staff_number i shift (Layout/Front-end)
-- Legg til/fjern ansatt fra shift (Siden som er laget for å se på genererte skift kan brukes)(Front-end)
+- Legg til/fjern ansatt fra shift JS (Siden som er laget for å se på genererte skift kan brukes)(Front-end)
+- Legg til/fjern ansatt fra shift HTML (Siden som er laget for å se på genererte skift kan brukes)(Front-end)
+
 
 ###
 
