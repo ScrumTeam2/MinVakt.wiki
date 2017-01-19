@@ -12,7 +12,7 @@ Comment : Sender inn forespørsel, sjekker om det er tilgjengelige mennesker. Om
 - Godkjenne vaktbytte (Finne ut om det trengs og omstrukturere database, evt. gjøre disse endringene)(Database)
 - DBM godkjenne vaktbytte (Database)
 - Matche vil bytte med vil ta vakt (Finne matcher som er tilgjengelig for gitt vakt)(Backend)
-- Legg inn forespørsel til DB (Backend)
+- Legg inn forespørsel til DB (Må lage rest, kanskje noe DBM)(Backend)
 - Rest hente og byttevarsel (Sende melding til de som matchet vakten)(Backend)
 - DBM hente byttevarsel (Sende melding til de som matchet vakten)(Backend)
 - Rest admin godkjenne vaktbytte (Back-end)
@@ -20,18 +20,24 @@ Comment : Sender inn forespørsel, sjekker om det er tilgjengelige mennesker. Om
 - Ansatt godkjenne vakt (Feed)(HTML)(Lage ny html side av admin feed, med kun meldinger)(Front-end)
 - Ansatt godkjenne vakt (JS)(Hente inn data fra REST med javascript)(Front-end)
 - Admin godkjenne vakt (JS)(Legger inn funksjoner for å godkjenne byttet)
+- Bytte vakt (Kode innenfor egne skift)(Front-end)
+- Layout (Tegne opp hvordan man skal bytte) (Layout)
 
+
+###Generere vaktliste
+Comment: Velger antall folk som skal være på jobb, en gang for hver dag i uken. Dette sendes til backend, som fyller opp vaktlisten (tar hensyn til stillingsprosent, ikke bli satt opp på samme dag (om det går opp), og at det er riktige ratioer mellom kategorier) i seks uker fremover. Dette blir sent til front-end.
+
+- Algoritme turnus (se kravene over)(Backend)
+- Registrere turnus (HTML)(Front-end)
+- Registrere turnus (JS)(Front-end)
+- 
 
 ###Diverse
 Comment: Småting som må sjekkes ut som ikke har sammenheng med et spesifikt punkt.
 
 - Gå gjennom registrering rest (Fikse tilbakemeldinger fra ok til error)
-- Ordne registrering js for å håndtere allerede brukt mail/email
-
-
-- Sende melding til admin om status for en vakt (Backend)
-
-- Test
--
+- (Ordne registrering js for å håndtere allerede brukt mail/email)
+- Endre layout vaktliste (Layout)
+- Endre layout vaktliste (Front-end)
 
 ###
