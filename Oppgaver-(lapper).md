@@ -61,10 +61,19 @@ Comment: ?
 
 
 ###Timebank
+Comment: Endre overtime-tabell til ny løsning
+- REST: Legge inn overtid, tar inn shift ID, antall kvarter overtid/undertid
+- DB: Legge til boolean for godkjent avvik
+- Backend-db: Hent ikke-godkjent overtid (feed)
+- REST: Hent ikke-godkjent overtid (feed)
+- Front-end: Hent ikke-godkjente overtider i adminfeed
+- Front-end: HTML for registrering av avvik
+- Front-end: JS for registrering av avvik
+
 
 ###Endre passord
 - Sende mail med passord etter opprettelse av ny bruker (Back-end)
-- (DB-backend endre passord) _Lag test_
+- (DB-backend endre passord) _Trenger kun test_
 - REST endre passord
 - REST glemt passord
 - JS glemt passord-form (AJAX)
