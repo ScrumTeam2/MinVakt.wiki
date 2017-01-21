@@ -34,7 +34,7 @@ Comment : Sender inn forespørsel, sjekker om det er tilgjengelige mennesker. Om
 Comment: Velger antall folk som skal være på jobb, en gang for hver dag i uken. Dette sendes til backend, som fyller opp vaktlisten (tar hensyn til stillingsprosent, ikke bli satt opp på samme dag (om det går opp), og at det er riktige ratioer mellom kategorier) i seks uker fremover. Dette blir sent til front-end.
 
 - Legg til godkjent boolean i DB_shift (For å se om den genererte vaktlisten er godkjent(Database)
-- Algoritme turnus (se kravene over)(Back-end)
+- ~~Algoritme turnus (se kravene over)(Back-end)~~
 - Rest sende turnus (Back-end)
 - Rest få turuns (Back-end)
 - Sjekk allerede registrert (Back-end)
