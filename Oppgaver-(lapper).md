@@ -83,8 +83,8 @@ Comment: Endre overtime-tabell til ny løsning
 ###Diverse
 Comment: Småting som må sjekkes ut som ikke har sammenheng med et spesifikt punkt.
 
-- Gå gjennom registrering rest (Fikse tilbakemeldinger fra ok til error)
-- (Ordne registrering js for å håndtere allerede brukt mail/email)
+- ~~Gå gjennom registrering rest (Fikse tilbakemeldinger fra ok til error)~~
+- ~~(Ordne registrering js for å håndtere allerede brukt mail/email)~~
 - Endre layout vaktliste (Layout)
 - Endre layout vaktliste (Front-end)
 
