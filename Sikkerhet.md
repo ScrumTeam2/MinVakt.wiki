@@ -23,3 +23,24 @@ __Vårt system tar inn inndata fra brukere, og vi kan da være eksponert for A3.
 __Vårt system har REST-endpointer som inneholder reelle navn/nøkler, og vi kan da være eksponert for A4.__
 - Alle REST-endpoints sjekker om klienten har tilstrekkelig autorisasjon for å få tilgang til ressursen. En bruker vil derfor ikke kunne manipulere URL for å få tilgang til ressursen ment for andre
 - Hvis en bruker skal aksessere noe som har direkte tilkobling til en selv, bestemmes dette av sesjonen, og ikke inndata. Et eksempel er REST-kallet for å få egne vakter: Det er _/shift_, og ikke _/shift/{minId}_
+
+## A5 - Security Misconfiguration
+__Så og si alle system er eksponert for A5, og vårt system er ikke mer enn andre.__
+- Vi har prøvd å bruke oppdaterte versjoner av alle våre Maven-avhengigheter
+- I produksjonsmiljø ville man ha skrudd av utviklingsfunksjoner som f.eks. stacktrace i nettleser
+
+## A6 - Sensitive Data Exposure
+__Vårt system lagrer ikke noen sensitiv informasjon. For passord, se __A2__
+- I produksjonsmiljø ville systemet kjørt med SSL over HTTPS
+
+## A7 - Missing Function Level Access Control
+__Se A4 punkt nr. 2__
+
+## A8 - Cross-Site Request Forgery (CSRF)
+__Vi har ikke implementert noen form for CSRF-token, da dette kan være omfattende
+
+## A9 - Using Components with Known Vulnerabilities
+- Vi har prøvd å bruke oppdaterte versjoner av alle våre Maven-avhengigheter
+
+## A10 - Unvalidated Redirects and Forwards
+__Vårt system har ikke redirect/forward som kan bestemmes direkte av inndata, og er derfor sikret for disse typer angrep.__
