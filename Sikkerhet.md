@@ -22,3 +22,4 @@ __Vårt system tar inn inndata fra brukere, og vi kan da være eksponert for A3.
 ## A4 - Insecure Direct Object References
 __Vårt system har REST-endpointer som inneholder reelle navn/nøkler, og vi kan da være eksponert for A4.__
 - Alle REST-endpoints sjekker om klienten har tilstrekkelig autorisasjon for å få tilgang til ressursen. En bruker vil derfor ikke kunne manipulere URL for å få tilgang til ressursen ment for andre
+- Hvis en bruker skal aksessere noe som har direkte tilkobling til en selv, bestemmes dette av sesjonen, og ikke inndata. Et eksempel er REST-kallet for å få egne vakter: Det er ~~/shift~~, og ikke ~~/shift/{minId}~~
