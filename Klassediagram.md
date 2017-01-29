@@ -1,6 +1,6 @@
 [![Fullt klassediagram](https://scrumteam2.github.io/images/full.png)](https://scrumteam2.github.io/images/full.png)
-_Klassediagram som viser alle klassene og deres relasjoner. Trykk på bilde for å se fullversjon._
+**Klassediagram som viser alle klassene og deres relasjoner. Trykk på bilde for å se fullversjon.**
 
 
-![Arv](https://scrumteam2.github.io/images/arv.png)
-_Klassediagram som viser arv mellom klasser_
+[![Arv](https://scrumteam2.github.io/images/arv.png)](https://scrumteam2.github.io/images/arv.png)
+**Klassediagram som viser arv mellom klasser. Trykk på bilde for å se fullversjon.**
