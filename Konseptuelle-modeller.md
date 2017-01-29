@@ -1,7 +1,5 @@
 # Designelemeneter og fargevalg
-![](https://scrumteam2.github.io/images/screenshot1.png)
-![](https://scrumteam2.github.io/images/screenshot2.png)
-![](https://scrumteam2.github.io/images/screenshot3.png)
+![](https://scrumteam2.github.io/images/layout.png)
 ## Designelementer
 Alle designelementer i systemet er basert på eksisterende elementer fra store aktører som i dag er brukt av millioner av brukere daglig. Det er tatt stor inspirasjon fra Google sitt material design og Apple sitt iOS-grensesnitt.
 ## Fargevalg
