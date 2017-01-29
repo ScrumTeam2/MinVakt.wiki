@@ -23,4 +23,6 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 ||||||
 |SecureService| |  | Har ansvar for å verifisere en session |Bruker og Admin|
 ||||||
-|SessionService|/session/login |POST| Sjekker om session eksisterer. Dersom ikke, forsøk å opprett ny session om brukernavn og passord er riktig.|Bruker og Admin|
+|SessionService|/session/login |POST| Sjekker om session eksisterer. Dersom ikke, forsøk å opprett ny session om brukernavn og passord er riktig.|Bruker|
+|SessionService|/session/check |GET| Sjekker om brukeren fortsatt er pålogget|Bruker|
+|SessionService|/session/log_out |GET| Logger ut brukeren|Bruker|
