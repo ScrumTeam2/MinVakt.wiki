@@ -1,6 +1,7 @@
 ### Prosjektinformasjon
 - [Om prosjektet](Home)
 - [Installasjon og kjøring](Installasjon-og-kjøring)
+- [Burdown Charts](Burdown-charts)
 
 ###  Krav
 - [User stories](User-stories)
