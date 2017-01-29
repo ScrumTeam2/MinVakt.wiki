@@ -157,7 +157,7 @@ Tester mener menyen (venstre side) kanskje skulle vært sortert alfabetisk, elle
 
 **Logg ut av ansatt-bruker**
 
-Enkelt!
+_Ingenting å notere_
 
 **Logg inn med admin-brukernavn og passord
 Brukernavn: admin
