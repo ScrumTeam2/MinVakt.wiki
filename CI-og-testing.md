@@ -7,5 +7,5 @@ Når vi har jobbet med prosjektet, har hvert medlem opprettet sine egne feature-
 Denne metoden for å utvikle minsker sjansene for kodekonflikter (feil med merging), regresjonsfeil, og sikrer generelt at master-branchen alltid kompilerer og består alle enhetstester.
 
 # Testing
-Vi bruker JUnit for enhetstesting, da dette rammeverket både er enkelt å bruke, og dekker våre behov. Vi har skrevet tester for alt vi mener er nødvendig i backend, noe som kan inspiseres på vår codecov.io-prosjektside. Det er ingen enhetstesting av frontend-kode, da vi etter undersøkelse besluttet å teste frontend på andre måter.
+Vi bruker JUnit for enhetstesting, da dette rammeverket både er enkelt å bruke, og dekker våre behov. Vi har skrevet tester for alt vi mener er nødvendig i backend, noe som kan inspiseres på [vår codecov.io-prosjektside](https://codecov.io/gh/ScrumTeam2/MinVakt). REST-ressursene og databasekoden er det viktigste fokuset i testene, men også hjelpeklasser og mye logikk testes. Det er ingen enhetstesting av frontend-kode, da vi etter undersøkelse besluttet å teste frontend manuelt.
 JUnit-testene kan kjøres med kommandoen `mvn test` i prosjektmappen.
