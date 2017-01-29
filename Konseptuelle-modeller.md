@@ -5,6 +5,7 @@ Alle designelementer i systemet er basert på eksisterende elementer fra store a
 Hovedfargen i systemet er en dyp blåfarge. Fargen er valgt med bakgrunn i at blå er en farge som står for trygghet, tillit og kunnskap, og er derfor vidt brukt i helsetjenesten.
 
 # Kalender
+![](https://scrumteam2.github.io/images/kalender.png)
 Kalendervisningen øverst på vaktlistesiden, gjør det enkelt å navigere til ulike vakter. Den er laget som en tradisjonell kalendervisning da det er en kjent måte å navigere i datoer. Vi har valgt at kalenderen kun skal være et navigeringselement og har derfor plassert informasjonen om vaktene i en vaktliste under kalenderen. Listevisninger for vakter er veldig vanlig i fysisk form og det vil derfor være veldig enkelt å forholde seg til dette.
 
 # Symboler
