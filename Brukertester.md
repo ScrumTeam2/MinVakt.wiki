@@ -30,7 +30,7 @@ Veldig enkelt å søke på personer. Prøvde å søke på sykepleier og fikk ikk
 
 Veldig enkelt å logge ut. 
 
-**Logg inn med admin-brukernavn og passord
+**Logg inn med admin-brukernavn og passord.
 Brukernavn: admin
 Passord: password**
 
