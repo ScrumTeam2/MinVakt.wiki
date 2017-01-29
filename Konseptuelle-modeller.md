@@ -4,6 +4,7 @@
 Alle designelementer i systemet er basert på eksisterende elementer fra store aktører som i dag er brukt av millioner av brukere daglig. Det er tatt stor inspirasjon fra Google sitt material design og Apple sitt iOS-grensesnitt.
 ## Fargevalg
 Hovedfargen i systemet er en dyp blåfarge. Fargen er valgt med bakgrunn i at blå er en farge som står for trygghet, tillit og kunnskap, og er derfor vidt brukt i helsetjenesten.
+Kontrast mellom tekst og bakgrunn oppfyller minimum AA i WCAG 2.0 for å ha god lesbarhet for alle. Viktige funksjoner er heller ikke avhengig av farge, men farger er i noen tilfeller brukt for å raskere synliggjøre enkelte funksjoner (progressive enhancement).
 
 # Kalender
 ![](https://scrumteam2.github.io/images/kalender.png)
