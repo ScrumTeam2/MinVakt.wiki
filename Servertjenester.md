@@ -29,3 +29,4 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 ||||||
 |ShiftPlan|/shiftplan|POST| Genererer turnus for gitt startdato | Admin |
 |ShiftPlan|/shiftplan/approve |POST|Setter gitte shiftID som godkjent|Bruker|
+||||||
