@@ -21,8 +21,8 @@ Enkelt å logge inn. Oversikten over vaktene ser veldig uoversiktlig ut. Hadde v
 
 Lett å finne. Lett å forstå at man skal trykke på infotegnet for å se hvem man skal jobbe sammen med. 
 
-**Prøv å finne liste over ansatte
-Prøv å finne stillingstittelen og stillingsprosenten til Stig Smith (ved å bruke søkefunksjonen)**
+**Prøv å finne liste over ansatte.
+Forsøk deretter å finne stillingstittel og stillingsprosent til Stig Smith (ved å bruke søkefunksjonen)**
 
 Veldig enkelt å søke på personer. Prøvde å søke på sykepleier og fikk ikke noe opp, hadde vært fint å kunne søke på stillingstittel. Fint at det står hvem som er vaktansvarlig på hver vakt. 
 
