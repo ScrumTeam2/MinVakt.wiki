@@ -1,6 +1,6 @@
 ### Prosjektinformasjon
 - [Om prosjektet](Om)
-- [Installasjon](Installasjon-og-kjøring)
+- [Installasjon og kjøring](Installasjon-og-kjøring)
 
 ###  Krav
 - [User stories](User-stories)
