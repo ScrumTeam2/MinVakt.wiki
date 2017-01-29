@@ -16,3 +16,7 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |NewsFeed| /newsfeed | GET | Returnerer liste med notifikasjoner fra nyhetsfeeden med relevant informasjon for admin eller ansatt  |Bruker og Admin|
 |NewsFeed| /newsfeed/{feedid} | POST | Oppdaterer nyhetsfeeden med notifikasjoner for gitt brukerID, og hvilken kategori feed-elementet tilhører  |Bruker og Admin|
 ||||||
+|Overtime| /overtime/| POST | Registrer overtid for bruker. Dersom bruker ikke er admin, brukes session userID for å hente bruker ID.  |Bruker og Admin|
+|Overtime| /overtime/| GET | Returnerer overtid for en bruker |Bruker|
+|Overtime| /overtime/shiftId/{shitId}| GET | Returnerer liste med registrerte overtider relatert til en vakt|Bruker|
+|Overtime| /overtime | DELETE | Sletter overtid for en bruker|Bruker|
