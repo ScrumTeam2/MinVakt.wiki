@@ -20,7 +20,9 @@ Dette dokumentet beskriver hvilke biblioteker og rammeverk vi bruker til prosjek
 - `org.apache.tomcat.tomcat-jdbc` - Har funksjonalitet for databasetilkoblingspool.
 
 ## Struktur
-All ordinær Java-kode ligger i `src/main/java`-mappen i rotmappen til prosjektet, mens alt av testkode (Java) ligger i `src/test/java`-mappen. Hele backend-delen av prosjektet ligger i prosjektpakken `no.ntnu.stud.minvakt`. I denne pakken finnes følgende underpakker:
+All ordinær Java-kode ligger i `src/main/java`-mappen i rotmappen til prosjektet, mens alt av testkode (Java) ligger i `src/test/java`-mappen.
+
+Hele backend-delen av prosjektet ligger i prosjektpakken `no.ntnu.stud.minvakt`. I denne pakken finnes følgende underpakker:
 - Databasekommunikasjon: `src/main/java/no/ntnu/stud/minvakt/database`
 - REST-kode: `src/main/java/no/ntnu/stud/minvakt/services`
 - Dataklasser (Entiteter): `src/main/java/no/ntnu/stud/minvakt/data`
