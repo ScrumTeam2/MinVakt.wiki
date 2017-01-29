@@ -3,16 +3,16 @@ Vi valgte å gjennomføre brukertesting ved å la testpersoner prøve ut produkt
 
 Vi fant ut at vi måtte endre i presentasjonen av vaktplanen, da den ene av testpersonene syntes denne funksjonen var veldig uoversiktlig. Dette tok vi videre med i betraktning da vi videreutviklet produktet. Vi implementerte tydeligere skiller mellom vaktene og sterkere kontraster. Ellers fikk vi mye gode tilbakemeldinger på at systemet for det meste var oversiktlig og intuitivt. 
 
-## Notater fra brukertestene
-### Brukertest #1
-#### Før testen
+# Notater fra brukertestene
+## Brukertest #1
+### __Før testen__
 - **Alder**: 54
 - **Jobber du i helsevesenet?**: Nei
 - **Har du brukt lignende system tidligere?**: Nei
 - **Har du noen forventninger til systemet, hva forventer du at du kan gjøre?**:
 Kommer til å gi god oversikt sånn jeg slipper å tenke så mye på hvordan jeg skal sette opp folk på jobb hvis jeg er administrator. Som sykepleier forventer jeg å få god oversikt over når og hvem jeg skal jobbe med over en gitt tidsperiode. Også fint om man kan se hvor mange som er på jobb på de ulike vaktene.
  
-#### Under testen
+### Under testen
 **Logg inn med ansatt-brukernavn og passord**
 
 Enkelt å logge inn. Oversikten over vaktene ser veldig uoversiktlig ut. Hadde ville hatt det som en timeplan eller en mer skjematisk framstilling. Vært mer oversiktlig å få en bedre oversikt med fokus på uker i stedet for enkeltdager nedover. Hadde også vært fint om det ble markert på timeplanen. Veldig vanskelig som det er nå å se raskt når man skal på jobb, vanskelig å få oversikt. 
@@ -42,7 +42,7 @@ _Det gikk problemfritt, ingenting å notere._
 
 _Ingenting å notere_
 
-#### Etter testen
+### Etter testen
 **Hva var helhetsinntrykket?**
 
 Et fint hjelpemiddel for administrator og ansatte. Det eneste var vaktkalenderen som var veldig uryddig. Må enten sorteres på dager, eller som en timeplan. Må kunne se med en gang når man skal jobbe, ikke bruke masse tid på sette seg ned og studere oversikten. 
