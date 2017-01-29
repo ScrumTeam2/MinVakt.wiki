@@ -44,3 +44,14 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Shift|/shift/availableShifts | GET | Returnerer liste med alle vakter som ikke nok ansatte|Admin|
 |Shift|/shift/user/valid_absence/{shiftId}| GET | Registrerer fravær for en vakt. Sender notifikasjoner til relevante brukere.| Bruker|
 |Shift|/shift/user/shift_change/{shiftId}| GET | Registrerer vaktbytte for en vakt. Sender notifikasjoner til relevante brukere/administrator. | Bruker|
+||||||
+|UserAdmin|/admin/createuser | POST | Oppretter en ny bruker | Admin |
+|UserAdmin|/admin/edituser | POST | Endrer brukerinformasjon for en gitt bruker | Admin |
+|UserAdmin|/admin/deleteuser/{userId} | DELETE | Sletter en gitt bruker| Admin |
+||||||
+|UserService|/user | GET | Returnerer liste med brukere| Bruker |
+|UserService|/user/category | GET | Returnerer brukere for en gitt kategori | Bruker |
+|UserService|/user/{userId} | GET | Returnerer brukerobjekt gitt brukerID | Bruker |
+|UserService|/user/changepass | POST | Endre passord for en bruker | Bruker |
+|UserService|/user/forgottenpass |POST| Tilbakestille glemt passord Gitt e-post for en bruker. Sender nytt passord på e-post | Bruker |
+|UserService|/user/edituser |POST | Endre brukerinformasjon for bruker som kaller på denne metoden. | Bruker|
