@@ -56,3 +56,4 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |UserService|/user/forgottenpass |POST| Tilbakestille glemt passord Gitt e-post for en bruker. Sender nytt passord på e-post | Bruker |
 |UserService|/user/edituser |POST | Endre brukerinformasjon for bruker som kaller på denne metoden. | Bruker|
 |UserService|/user/profile |GET | Returnerer brukerinformasjon fra session | Bruker|
+||||||
