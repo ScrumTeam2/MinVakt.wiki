@@ -3,6 +3,7 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 
 |Service| URI | Metoder |Beskrivelse|
 |-------|-----|--------|----------|
+|Availability| /availability/user | GET |Henter tilgjengelige datoer for bruker|
 |Availability| /availability/setAvailable | POST: ??? |--|
 || /availability/user | GET: list alle tilgjengelige vakter for egen bruker |--|
 || /shift |POST  |--|
