@@ -5,5 +5,5 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |----------------------------|-----------------------------------------------------|
 | /availability/setAvailable | POST: ??? |
 | /availability/user | GET: list alle tilgjengelige vakter for egen bruker |
-| /shift |  |
+| /shift |POST  |
 |  |  |
