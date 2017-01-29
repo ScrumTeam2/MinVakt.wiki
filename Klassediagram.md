@@ -1,0 +1,1 @@
+![Fullt klassediagram](https://scrumteam2.github.io/images/full.png)
