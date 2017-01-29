@@ -1,5 +1,5 @@
 ### Prosjektinformasjon
-- [Om prosjektet](/)
+- [Om prosjektet]()
 - [Installasjon og kjøring](Installasjon-og-kjøring)
 
 ###  Krav
