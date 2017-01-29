@@ -25,7 +25,7 @@ Database-manager-klassene har som arbeid å hente, endre, og slette på informas
 Mail-controllerklassen har som arbeid å motta forespørsel om utsending av e-post. Den sender da en request via API til en ekstern mailserver med blant annet informasjon som mottakerens e-post, emne, og innhold.
 
 ###Ekstern mailserver
-Den eksterne mailserveren behandler utsendig av mail til angitte mottaker(e) og innhold/emne. For mailutsendign foregår forespørslene via SMTP.
+Den eksterne mailserveren behandler utsendig av mail til angitte mottaker(e) og innhold/emne. Forespørsler for mailutsendig foregår via SMTP.
 
 
 ###Database
