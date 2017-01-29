@@ -21,4 +21,6 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Overtime| /overtime/shiftId/{shitId}| GET | Returnerer liste med registrerte overtider relatert til en vakt|Bruker|
 |Overtime| /overtime | DELETE | Sletter overtid for en bruker. Metoden brukes kun i testklasse.|Bruker|
 ||||||
-|SecureService| |  | Har ansvar for sessions |Bruker og Admin|
+|SecureService| |  | Har ansvar for å verifisere en session |Bruker og Admin|
+||||||
+|SessionService|/session/login |POST| Sjekker om session eksisterer. Dersom ikke, forsøk å opprett ny session om brukernavn og passord er riktig.|Bruker og Admin|
