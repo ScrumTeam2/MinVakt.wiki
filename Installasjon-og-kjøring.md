@@ -2,7 +2,7 @@
 Det er forutsatt at følgende allerede er satt opp/installert:
 - MySQL-server
 - Java 8
-- Tomcat 7+
+- Tomcat 7 eller nyere
 
 1. Last ned/clone prosjektet fra GitHub
 2. Lag en ny database, og importer databaseskjemaet fra `sql/db.sql`
