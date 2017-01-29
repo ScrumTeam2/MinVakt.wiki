@@ -32,4 +32,6 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 ||||||
 |Shift|/shift|POST| Oppretter ny vakt gitt vaktobjekt|Admin |
 |Shift|/shift|GET| Returnerer liste med vakter og informasjon om vakten for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Bruker |
-|Shift|/shift/shiftsAvailablity |GET| Returnerer liste med vakter og informasjon om vakten - med unntak av avdeling - for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Admin |
+|Shift|/shift/shiftsAvailablity |GET| Returnerer liste med vakter og informasjon om vakten - med unntak av avdeling - for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Bruker |
+|Shift|/shift/{shiftId} | DELETE |Eliminerer en vakt gitt vaktID|Admin|
+|Shift|/shift/{shiftId} | GET | Returnerer vaktobjekt for en gitt vaktID|Admin|
