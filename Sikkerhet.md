@@ -1,4 +1,3 @@
-# Sikkerhet
 Vi har forholdt oss til sikkerhetsanbefalingene til OWASP, mer nøyaktig deres topp 10-liste over sikkerhetsrisikoer.
 
 ## A1 - Injection
