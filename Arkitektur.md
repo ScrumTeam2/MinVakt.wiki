@@ -6,10 +6,10 @@ En kort tekstlig beskrivelse bør være med for hver figur.
 
 [![Arkitektur](https://scrumteam2.github.io/images/MinVaktArkitektur.svg)](https://scrumteam2.github.io/images/MinVaktArkitektur.svg)
 
-Klient
+##Klient
 Klienten har som arbeid å motta forespørsler, og sende forespørsler. Dette foretas gjennom HTTP kall til serveren for HTML/CSS/JS, og REST kall til serveren via AJAX (jQuery Library). 
 
-Server - HTML/JS
+###Server - HTML/JS
 Ved klientkall for HTML/JS transporteres HTML/JS/CSS fra server til klient via HTTP.
 
 Server - REST
