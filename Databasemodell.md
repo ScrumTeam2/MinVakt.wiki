@@ -1,0 +1,1 @@
+![](https://github.com/ScrumTeam2/ScrumTeam2.github.io/blob/master/images/Databasemodell.png)
