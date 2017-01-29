@@ -9,4 +9,5 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Availability| /availability/deleteAvailable | POST |Setter valgte datoer for tilgjengelighet som ikke tilgjengelig |Bruker|
 |Availability| /availability/shift/{shiftid} | GET | Returnerer tilgjengelige brukere for en shift  |Admin|
 ||||||
-|Department| /department/{deptId} | GET | Returnerer avdelingsnavn gitt avdelingsID   |Bruker|
+|Department| /department/{deptId} | GET | Returnerer avdelingsnavn gitt avdelings ID   |Bruker|
+|Department| /department/withData | GET | Returnerer liste med avdelinger og generell informasjon om avdelingens relasjon til brukeren   |Bruker|
