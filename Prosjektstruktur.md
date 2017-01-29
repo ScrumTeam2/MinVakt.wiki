@@ -4,6 +4,7 @@ Dette dokumentet beskriver hvilke biblioteker og rammeverk vi bruker til prosjek
 ## Rammeverk
 - JAX-RS (Jersey) for REST-API
 - JUnit for enhetstesting
+- JQuery for å lettere skrive god JavaScript-kode
 
 ## Biblioteker
 - `commons-dbutils.commons-dbutils` - Inneholder hjelpemetoder for databasetilkoblinger
