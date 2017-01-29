@@ -6,7 +6,7 @@ Alle designelementer i systemet er basert på eksisterende elementer fra store a
 Hovedfargen i systemet er en dyp blåfarge. Fargen er valgt med bakgrunn i at blå er en farge som står for trygghet, tillit og kunnskap, og er derfor vidt brukt i helsetjenesten.
 Kontrast mellom tekst og bakgrunn oppfyller minimum AA i WCAG 2.0 for å ha god lesbarhet for alle. Viktige funksjoner er heller ikke avhengig av farge, men farger er i noen tilfeller brukt for å raskere synliggjøre enkelte funksjoner (progressive enhancement).
 ## Tilgjengelighet
-Skjemaer, knapper og andre navigeringselementer kan nås ved hjelp av tastaturnavigering (tabbing) og har forklarende tekst der det er nødvendig.
+Skjemaer, knapper og andre navigeringselementer kan nås ved hjelp av tastaturnavigering (tabbing) og har forklarende tekst der det er nødvendig så skjermlesere vil få nødvendig informasjon om navigering.
 
 # Kalender
 ![](https://scrumteam2.github.io/images/kalender.png)
