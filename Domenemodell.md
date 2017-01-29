@@ -1,0 +1,1 @@
+![](https://scrumteam2.github.io/images/domenemodell.png)
