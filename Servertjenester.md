@@ -34,4 +34,13 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Shift|/shift|GET| Returnerer liste med vakter og informasjon om vakten for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Bruker |
 |Shift|/shift/shiftsAvailablity |GET| Returnerer liste med vakter og informasjon om vakten - med unntak av avdeling - for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Bruker |
 |Shift|/shift/{shiftId} | DELETE |Eliminerer en vakt gitt vaktID|Admin|
-|Shift|/shift/{shiftId} | GET | Returnerer vaktobjekt for en gitt vaktID|Admin|
+|Shift|/shift/{shiftId} | GET | Returnerer vaktobjekt for en gitt vaktID|Bruker|
+|Shift|/shift/{shiftId}/user/{userId} | POST | Legger til ansatt på en vakt gitt vaktID |Admin|
+|Shift|/shift/{shiftId}/user/{userId} | DELETE | Fjerner en ansatt fra en vakt gitt vaktID |Admin|
+|Shift|/shift/{shiftId}/replaceuser | POST | Bytter mellom to ansatte for en gitt vakt |Admin|
+|Shift|/shift/{shiftId}/set_staff | POST | Setter antall ansatte en shift skal ha |Admin|
+|Shift|/shift/user | GET | Returnerer vakter på en spesifikk dag for en bruker |Bruker|
+|Shift|/shift/user/{userid} | GET | Returnerer liste med vakter for en bruker |Admin|
+|Shift|/shift/availableShifts | GET | Returnerer liste med alle vakter som ikke nok ansatte|Admin|
+|Shift|/shift/user/valid_absence/{shiftId}| GET | Registrerer fravær for en vakt. Sender notifikasjoner til relevante brukere.| Bruker|
+|Shift|/shift/user/shift_change/{shiftId}| GET | Registrerer vaktbytte for en vakt. Sender notifikasjoner til relevante brukere/administrator. | Bruker|
