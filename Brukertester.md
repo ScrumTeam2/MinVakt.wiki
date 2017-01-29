@@ -63,7 +63,7 @@ Nettbrett som bruker. PC som administrator.
 
 Nei
 
-### Brukertest #2
+## Brukertest #2
 ### __Før testen__
 - **Alder**: 32
 - **Jobber du i helsevesenet?**: Ja, sykepleier på St. Olavs
@@ -125,5 +125,5 @@ PC og mobil.
 
 Nei
 
-### Brukertest #3
+## Brukertest #3
 
