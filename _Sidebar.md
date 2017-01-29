@@ -16,6 +16,6 @@
 - [Klassediagram](Klassediagram)
 - [Servertjenester](Servertjenester)
 - [Databasemodell](Databasemodell)
-- [Dokumentasjon av kildekode (JavaDoc)](https://scrumteam2.github.io/javadoc/index.html)
+- [Dokumentasjon av kildekode](Dokumentasjon)
 - [CI og testing](CI-og-testing)
 - [Sikkerhet](Sikkerhet)
