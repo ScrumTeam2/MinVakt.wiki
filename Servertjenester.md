@@ -28,5 +28,8 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |SessionService|/session/log_out |GET| Logger ut brukeren|Bruker|
 ||||||
 |ShiftPlan|/shiftplan|POST| Genererer turnus for gitt startdato | Admin |
-|ShiftPlan|/shiftplan/approve |POST|Setter gitte shiftID som godkjent|Bruker|
+|ShiftPlan|/shiftplan/approve |POST|Setter gitte vaktID som godkjent|Admin|
 ||||||
+|Shift|/shift|POST| Oppretter ny vakt gitt vaktobjekt|Admin |
+|Shift|/shift|GET| Returnerer liste med vakter og informasjon om vakten for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Bruker |
+|Shift|/shift/shiftsAvailablity |GET| Returnerer liste med vakter og informasjon om vakten - med unntak av avdeling - for en bruker, gitt dato og antall dager fram i tid fra spesifisert dato|Admin |
