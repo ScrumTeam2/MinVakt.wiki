@@ -30,7 +30,7 @@ Hele backend-delen av prosjektet ligger i prosjektpakken `no.ntnu.stud.minvakt`.
 - Hjelpeklasser/verktøy: `src/main/java/no/ntnu/stud/minvakt/util`
 - Jersey-spesifikk kode: `src/main/java/no/ntnu/stud/minvakt/jersey`
 
-Det finnes også konfigurasjonsfiler for backned:
+Det finnes også konfigurasjonsfiler for backend:
 - Servlet-konfigurasjonen: `src/main/webapp/WEB-INF/web.xml`
 - MinVakt-konfigurasjon (database og mail): `src/main/webapp/WEB-INF/MinVakt.properties`
 
