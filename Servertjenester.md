@@ -6,7 +6,6 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Availability| /availability/user | GET |Returnerer tilgjengelige datoer for bruker|
 |Availability| /availability/setAvailable | POST |Setter tilgjengelige datoer(shifts) for en bruker|
 |Availability| /availability/date | GET |Returnerer vakter for en bruker gitt dato|
-
-|| /availability/user | GET: list alle tilgjengelige vakter for egen bruker |--|
+|            | /availability/user | GET: list alle tilgjengelige vakter for egen bruker |
 || /shift |POST  |--|
 ||  /shift|GET |--|--|
