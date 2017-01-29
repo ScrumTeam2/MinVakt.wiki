@@ -29,4 +29,4 @@ Den eksterne mailserveren behandler utsendig av mail til angitte mottaker(e) og 
 
 
 ###Database
-Databasen har som arbeid å lagre innsatt informasjon i tabeller og kolonner. Databasen har i seg selv mange komplekse funksjoner for å kunne effektivt hente, lagre, og endre på informasjon ved spesifikke kall. Kallene utføres fra databasemanager. 
+Databasen har som arbeid å lagre innsatt informasjon i tabeller og kolonner. Databasen har i seg selv mange komplekse funksjoner for å kunne effektivt hente, lagre, og endre på informasjon ved spesifikke kall. Kallene utføres fra database-manager. 
