@@ -18,8 +18,8 @@ Serverens REST klasser i Java har som arbeid å motta forespørsler fra klient, 
 ###Server - Controller/Util
 Controller/Util klassene i serveren har som arbeid å kjøre algoritmer og operasjoner og mekanismer som feks feilhåndtering av informasjon, filtrering, kryptering, logging, og kalkuleringer.
 
-###Server - DatabaseManager
-Databasemanager-klassene har som arbeid å hente, endre, og slette på informasjon i databasen. Databasemangeren kommuniserer direkte med databasen og RESTklassen for å kunne hente eller endre på informasjon som ligger i databasen.
+###Server - Database-manager
+Database-manager-klassene har som arbeid å hente, endre, og slette på informasjon i databasen. Database-mangeren kommuniserer direkte med databasen og RESTklassen for å kunne hente eller endre på informasjon som ligger i databasen.
 
 ###Server - Mail-controller
 Mail-controllerklassen har som arbeid å motta forespørsel om utsending av e-post. Den sender da en request via API til en ekstern mailserver med blant annet informasjon som mottakerens e-post, emne, og innhold.
