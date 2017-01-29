@@ -1,5 +1,6 @@
 ### Prosjektinformasjon
 - [Om prosjektet](Om)
+- [Installasjon](Installasjon-og-kjøring)
 
 ###  Krav
 - [User stories](User-stories)
@@ -16,6 +17,5 @@
 - [Servertjenester](Servertjenester)
 - [Databasemodell](Databasemodell)
 - [Dokumentasjon av kildekode](Kodedokumentasjon)
-- [Installasjon](Installasjon)
 - [CI og testing](CI-og-testing)
 - [Sikkerhet](Sikkerhet)
