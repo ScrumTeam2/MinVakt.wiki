@@ -14,6 +14,6 @@ I dette dokumentet er alle REST-ressursene beskrevet. REST-endpointene kunne ha 
 |Department| /department/withData | GET | Returnerer liste med avdelinger og generell informasjon om avdelingens relasjon til brukeren   |Bruker|
 ||||||
 |NewsFeed| /newsfeed | GET | Returnerer liste med notifikasjoner fra nyhetsfeeden med relevant informasjon for admin eller ansatt  |Bruker og Admin|
-
 ||||||
 
+|NewsFeed| /newsfeed | GET | Returnerer liste med notifikasjoner fra nyhetsfeeden med relevant informasjon for admin eller ansatt  |Bruker og Admin|
