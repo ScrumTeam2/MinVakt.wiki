@@ -3,11 +3,12 @@ Vi valgte å gjennomføre brukertesting ved å la testpersoner prøve ut produkt
 
 Vi fant ut at vi måtte endre i presentasjonen av vaktplanen, da den ene av testpersonene syntes denne funksjonen var veldig uoversiktlig. Dette tok vi videre med i betraktning da vi videreutviklet produktet. Vi implementerte tydeligere skiller mellom vaktene og sterkere kontraster. Ellers fikk vi mye gode tilbakemeldinger på at systemet for det meste var oversiktlig og intuitivt. 
 
-## Brukertest #1
+## Notater fra brukertestene
+### Brukertest #1
 
 
-## Brukertest #2
+### Brukertest #2
 
 
-## Brukertest #3
+### Brukertest #3
 
