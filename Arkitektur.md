@@ -4,4 +4,4 @@ datakilder og kommunikasjonen mellom disse. Vis også eventuell lagdelt arkitekt
 større komponenter.
 En kort tekstlig beskrivelse bør være med for hver figur.
 
-![Arkitektur](https://scrumteam2.github.io/images/MinVaktArkitektur.svg)
+[![Arkitektur](https://scrumteam2.github.io/images/MinVaktArkitektur.svg)](https://scrumteam2.github.io/images/MinVaktArkitektur.svg)
