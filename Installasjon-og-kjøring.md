@@ -16,3 +16,12 @@ For øyeblikket kan prosjektet kun kjøres gjennom IntelliJ Idea Ultimate. Idée
 2. Trykk på +-tegnet øverst til høyre, og velg Tomcat server -> Local
 3. Trykk på Fix-knappen, og velg MinVakt-war
 4. Trykk OK, og kjør den nye konfigurasjonen
+
+# Brukere
+Assistentbruker
+Brukernavn: email2@minvaktscrum.no
+Passord: password
+
+Adminbruker
+Brukernavn: admin
+Passord: password
