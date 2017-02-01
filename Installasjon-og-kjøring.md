@@ -18,10 +18,10 @@ For øyeblikket kan prosjektet kun kjøres gjennom IntelliJ Idea Ultimate. Idée
 4. Trykk OK, og kjør den nye konfigurasjonen
 
 # Brukere
-Assistentbruker
+Assistentbruker - 
 Brukernavn: email2@minvaktscrum.no
 Passord: password
 
-Adminbruker
+Adminbruker - 
 Brukernavn: admin
 Passord: password
