@@ -14,7 +14,7 @@ For øyeblikket kan prosjektet kun kjøres gjennom IntelliJ Idea Ultimate. Idée
 
 1. Fra menyen, gå til Run -> Edit configurations
 2. Trykk på +-tegnet øverst til høyre, og velg Tomcat server -> Local
-3. Trykk på Fix-knappen, og velg MinVakt-war
+3. Trykk på Fix-knappen, og velg MinVakt-war exploded
 4. Trykk OK, og kjør den nye konfigurasjonen
 
 # Brukere
